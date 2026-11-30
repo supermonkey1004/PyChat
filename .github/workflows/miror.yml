@@ -15,7 +15,4 @@ jobs:
           fetch-depth: 0
       - uses: pixta-dev/repository-mirroring-action@v1
         with:
-          target_repo_url: https://codeberg.org/SuperMonkey1004/PyChat.git
-          ssh_private_key: ""
-          target_username: SuperMonkey1004
-          target_password: ${{ secrets.CODEBERG_TOKEN }}
+          target_repo_url: https://SuperMonkey1004:${{ secrets.CODEBERG_TOKEN }}@codeberg.org/SuperMonkey1004/PyChat.git
